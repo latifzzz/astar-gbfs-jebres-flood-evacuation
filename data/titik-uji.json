@@ -1,0 +1,71 @@
+{
+  "graf": "data/jebres-walk.graphml",
+  "batas_wilayah": "data/batas-kecamatan-surakarta.geojson",
+  "asal": [
+    {
+      "id": "O1",
+      "name": "SD Kanisius Sorogenen",
+      "lat": -7.56826,
+      "lon": 110.83969,
+      "source": "Winata dkk. (2025), Tabel 10",
+      "node_id": 4510772349,
+      "snap_distance_m": 51.1
+    },
+    {
+      "id": "O2",
+      "name": "SD Kanisius Pucangsawit",
+      "lat": -7.56849,
+      "lon": 110.84727,
+      "source": "Winata dkk. (2025), Tabel 10 (Canisius Elementary School Pucangsawit)",
+      "node_id": 11671470875,
+      "snap_distance_m": 24.5
+    },
+    {
+      "id": "O3",
+      "name": "Boing Tennis Center",
+      "lat": -7.56832,
+      "lon": 110.85472,
+      "source": "Winata dkk. (2025), Tabel 10",
+      "node_id": 11345735598,
+      "snap_distance_m": 13.3
+    },
+    {
+      "id": "O4",
+      "name": "Gedung Serba Guna Pucang Sawit Solo",
+      "lat": -7.56789,
+      "lon": 110.858,
+      "source": "Winata dkk. (2025), Tabel 10",
+      "node_id": 7287428281,
+      "snap_distance_m": 15.4
+    }
+  ],
+  "tujuan": [
+    {
+      "id": "T1",
+      "name": "Kantor Kecamatan Jebres",
+      "lat": -7.55509,
+      "lon": 110.85518,
+      "source": "Winata dkk. (2025), Tabel 9 & Perwali Surakarta No. 33/2023 Pasal 30(4)",
+      "node_id": 7353463159,
+      "snap_distance_m": 18.5
+    },
+    {
+      "id": "T2",
+      "name": "Stadion UNS",
+      "lat": -7.55629,
+      "lon": 110.85806,
+      "source": "Winata dkk. (2025), Tabel 9",
+      "node_id": 5572724468,
+      "snap_distance_m": 109.4
+    },
+    {
+      "id": "T3",
+      "name": "Kantor Kelurahan Jebres",
+      "lat": -7.558635,
+      "lon": 110.840693,
+      "source": "Perwali Surakarta No. 33/2023 Pasal 30(4) & situs resmi Kelurahan Jebres",
+      "node_id": 7345801532,
+      "snap_distance_m": 16.1
+    }
+  ]
+}

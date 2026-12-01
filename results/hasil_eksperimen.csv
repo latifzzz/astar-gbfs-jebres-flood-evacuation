@@ -1,0 +1,25 @@
+skenario,rute,asal,tujuan,reachable,astar_m,gbfs_m,selisih_m,selisih_pct,astar_expanded,gbfs_expanded,astar_frontier_max,gbfs_frontier_max,astar_ms,gbfs_ms
+Normal,O1->T1,SD Kanisius Sorogenen,Kantor Kecamatan Jebres,True,3048.54,3282.93,234.39,7.69,980,89,99,71,0.9788,0.0949
+Normal,O2->T1,SD Kanisius Pucangsawit,Kantor Kecamatan Jebres,True,2114.31,2345.07,230.76,10.91,518,70,68,61,0.5388,0.0696
+Normal,O3->T1,Boing Tennis Center,Kantor Kecamatan Jebres,True,2661.36,3210.74,549.38,20.64,815,70,93,55,0.8811,0.0793
+Normal,O4->T1,Gedung Serba Guna Pucang Sawit Solo,Kantor Kecamatan Jebres,True,2293.95,3501.46,1207.51,52.64,346,74,51,54,0.3426,0.0912
+Normal,O1->T2,SD Kanisius Sorogenen,Stadion UNS,True,3442.07,5670.72,2228.65,64.75,1467,121,121,67,1.6781,0.1117
+Normal,O2->T2,SD Kanisius Pucangsawit,Stadion UNS,True,2507.84,4733.63,2225.79,88.75,939,103,102,52,1.0168,0.0885
+Normal,O3->T2,Boing Tennis Center,Stadion UNS,True,2436.73,3292.28,855.55,35.11,432,91,88,42,0.4178,0.0781
+Normal,O4->T2,Gedung Serba Guna Pucang Sawit Solo,Stadion UNS,True,2046.4,2805.48,759.08,37.09,255,88,43,40,0.2236,0.0741
+Normal,O1->T3,SD Kanisius Sorogenen,Kantor Kelurahan Jebres,True,2124.34,2632.81,508.47,23.94,794,114,96,62,0.8659,0.1248
+Normal,O2->T3,SD Kanisius Pucangsawit,Kantor Kelurahan Jebres,True,2255.95,2889.94,633.99,28.1,1148,117,103,66,1.1217,0.1155
+Normal,O3->T3,Boing Tennis Center,Kantor Kelurahan Jebres,True,2803.0,3326.55,523.55,18.68,1124,90,93,63,1.1314,0.0879
+Normal,O4->T3,Gedung Serba Guna Pucang Sawit Solo,Kantor Kelurahan Jebres,True,3093.72,3617.27,523.55,16.92,1363,90,121,66,1.4174,0.0867
+Banjir_10pct,O1->T1,SD Kanisius Sorogenen,Kantor Kecamatan Jebres,True,3570.83,4336.32,765.5,21.44,1366,154,136,77,1.6772,0.1326
+Banjir_10pct,O2->T1,SD Kanisius Pucangsawit,Kantor Kecamatan Jebres,True,2261.26,2441.47,180.21,7.97,621,60,71,52,0.6314,0.0606
+Banjir_10pct,O3->T1,Boing Tennis Center,Kantor Kecamatan Jebres,True,2870.13,3368.89,498.76,17.38,735,116,90,53,0.6933,0.0995
+Banjir_10pct,O4->T1,Gedung Serba Guna Pucang Sawit Solo,Kantor Kecamatan Jebres,True,2600.91,3666.1,1065.19,40.95,336,112,46,52,0.2961,0.0917
+Banjir_10pct,O1->T2,SD Kanisius Sorogenen,Stadion UNS,True,3952.6,4607.83,655.23,16.58,2014,239,149,87,2.0834,0.2139
+Banjir_10pct,O2->T2,SD Kanisius Pucangsawit,Stadion UNS,True,2546.83,2870.89,324.07,12.72,880,171,80,62,0.8363,0.1437
+Banjir_10pct,O3->T2,Boing Tennis Center,Stadion UNS,True,2622.58,3798.31,1175.74,44.83,343,174,54,55,0.3671,0.1393
+Banjir_10pct,O4->T2,Gedung Serba Guna Pucang Sawit Solo,Stadion UNS,True,2353.36,4095.53,1742.17,74.03,232,174,34,55,0.1921,0.1325
+Banjir_10pct,O1->T3,SD Kanisius Sorogenen,Kantor Kelurahan Jebres,True,2126.0,2621.47,495.47,23.31,610,113,81,60,0.6664,0.0962
+Banjir_10pct,O2->T3,SD Kanisius Pucangsawit,Kantor Kelurahan Jebres,True,2255.95,3043.92,787.97,34.93,995,133,80,64,1.0212,0.117
+Banjir_10pct,O3->T3,Boing Tennis Center,Kantor Kelurahan Jebres,True,3040.19,3388.3,348.11,11.45,1052,109,81,65,1.0603,0.099
+Banjir_10pct,O4->T3,Gedung Serba Guna Pucang Sawit Solo,Kantor Kelurahan Jebres,True,3392.97,3685.51,292.54,8.62,1272,108,103,68,1.3536,0.0975

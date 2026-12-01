@@ -1,0 +1,3 @@
+skenario,total_rute,rute_tercapai,rata_astar_m,rata_gbfs_m,rata_selisih_pct,maks_selisih_pct,rata_astar_expanded,rata_gbfs_expanded,rata_astar_ms,rata_gbfs_ms
+Normal,12,12,2569.02,3442.41,33.77,88.75,848.4,93.1,0.884,0.092
+Banjir_10pct,12,12,2799.47,3493.71,26.18,74.03,871.3,138.6,0.907,0.119
